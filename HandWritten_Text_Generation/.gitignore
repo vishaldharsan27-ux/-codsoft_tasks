@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv*/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (keep local, exclude from Git)
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+
+# Training checkpoints
+artifacts/checkpoints/**
+!artifacts/checkpoints/.gitkeep
+
+# Keep trained models and generated images in Git
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Include trained Keras models
+!artifacts/models/*.keras
+
+# Include trained model files
+!artifacts/models/*.keras
+!artifacts/models/label_encoder.pkl
+# Include label encoder
+!artifacts/models/label_encoder.pkl

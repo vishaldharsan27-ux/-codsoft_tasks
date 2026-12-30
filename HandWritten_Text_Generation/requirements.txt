@@ -1,0 +1,10 @@
+# No third-party dependencies are required by the current scaffold.
+
+tensorflow
+numpy
+pillow
+joblib
+scikit-learn
+matplotlib
+pandas
+tqdm
